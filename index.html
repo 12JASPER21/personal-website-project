@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo">Jasper</a>
+    <nav class="navbar">
+      <a href="#" class="active">Home</a>
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero/Home Section -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h1>Hi, I'm Jasper Bautista</h1>
+      <h3>Computer Science Student</h3>
+      <div class="btn-box">
+        <a href="#contact">Get in touch</a>
+        <a href="#resume">View resume</a>
+      </div>
+    </div>
+
+    <div class="home-sci">
+      <a href="https://www.facebook.com/share/1H7mVofmiA/" target="_blank"><i class="bxl bx-facebook"></i></a>
+      <a href="https://www.instagram.com/wrld.of.jasper?igsh=OHN2NjJlZGJnaDd4" target="_blank"><i class="bxl bx-instagram"></i></a>
+      <a href="https://www.tiktok.com/@2jasper1?_t=ZS-904KLfmvZH6&_r=1" target="_blank"><i class="bxl bx-tiktok"></i></a>
+    </div>
+
+    <span class="home-imgHover"></span>
+  </section>
+
+  <!-- Resume Section: Education -->
+  <section id="resume" class="resume-education">
+    <div class="resume-content-education">
+      <h1>Education</h1>
+      <h3>Bachelor of Science In Computer Science</h3>
+      <h3>University of Northern Philippines</h3>
+      <h3>2023–2027</h3>
+      <div class="btn-box">
+        <br />
+        <a href="http://unp.edu.ph/" target="_blank">View School</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section: Skills -->
+  <section id="resume" class="resume-skills">
+    <div class="resume-content-skills">
+      <h1>Skills</h1>
+      <p>I specialize in building responsive, user-friendly websites with a strong focus on clean code and modern UI/UX design.</p>
+
+      <div class="skill">
+        <i class="bxl bx-html5"></i>
+        <div class="bar" data-skill="HTML">
+          <span style="width: 95%" data-width="95%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <i class="bxl bx-css3"></i>
+        <div class="bar" data-skill="CSS">
+          <span style="width: 85%" data-width="85%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <i class="bxl bx-javascript"></i>
+        <div class="bar" data-skill="JavaScript">
+          <span style="width: 70%" data-width="70%"></span>
+        </div>
+      </div>
+
+      <div class="skill">
+        <i class="bxl bx-figma"></i>
+        <div class="bar" data-skill="UX/UI">
+          <span style="width: 85%" data-width="85%"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="projects-grid">
+      <div class="project-content">
+        <img src="assests/CineRead.jpg" alt="CineRead App" />
+        <div class="layer"></div>
+        <div class="info">
+          <h3>CineRead App</h3>
+          <p>Watch and Read Application!</p>
+          <a href="assests/APPDEV-Manual.pdf" target="_blank">View</a>
+        </div>
+      </div>
+
+      <div class="project-content">
+        <img src="assests/HelmetSAi.png" alt="Helmet Type Identifier" />
+        <div class="layer"></div>
+        <div class="info">
+          <h3>Helmet Type Identifier</h3>
+          <p>Website that determines what type of helmet you have!</p>
+          <a href="https://12jasper21.github.io/helmet-type-identifier/" target="_blank">View</a>
+        </div>
+      </div>
+
+      <div class="project-content">
+        <img src="assests/SimplePersonalInfoWebsite.png" alt="Personal Information Website" />
+        <div class="layer"></div>
+        <div class="info">
+          <h3>Personal Information Website</h3>
+          <p>My Simple Personal Information Website!</p>
+          <a href="assests/Personal Info Website/index.html" target="_blank">View</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about-image">
+      <img src="assests/profile1.jpg" alt="Jasper Bautista" />
+    </div>
+    <div class="about-content">
+      <h2>About Me</h2>
+      <p>
+        I am Jasper Bautista, a Computer Science student passionate about web development, UI/UX design,
+        and creating modern, responsive websites. I enjoy solving problems with clean code and love
+        bringing ideas to life through technology and design.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <form class="contact-form" action="https://formspree.io/f/mvgwzbgl" method="POST">
+      <h2>Contact Me</h2>
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Jasper Bautista. All Rights Reserved.</p>
+    <div class="footer-sci">
+      <a href="https://www.facebook.com/share/1H7mVofmiA/" target="_blank"><i class="bxl bx-facebook"></i></a>
+      <a href="https://www.instagram.com/wrld.of.jasper?igsh=OHN2NjJlZGJnaDd4" target="_blank"><i class="bxl bx-instagram"></i></a>
+      <a href="https://www.tiktok.com/@2jasper1?_t=ZS-904KLfmvZH6&_r=1" target="_blank"><i class="bxl bx-tiktok"></i></a>
+    </div>
+  </footer>
+</body>
+</html>

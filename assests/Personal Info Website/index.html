@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jasper Information</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">Jasper</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#" class="active" onclick="showHome()">Home</a></li>
+        <li><a href="#" onclick="showPersonalInfo()">Personal Information</a></li>
+        <li><a href="#" onclick="showHobbies()">Hobbies</a></li>
+        <li><a href="#" onclick="showFavorites()">Favorites</a></li>
+        <li><a href="#" onclick="showSocials()">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="right">
+      <div id="home-content">
+        <h1>Hi, It's <span class="highlight">Jasper</span></h1>
+        <h2>I'm a <span class="highlight">CS Student</span></h2>
+        <p>Just a simple guy...</p>
+        
+        
+      </div>
+      <div id="personal-info" style="display:none; margin-top: 20px; font-size: 20px;">
+        <p><strong>Fullname:</strong> Japser Peruna Bautista</p>
+        <p><strong>Age:</strong> 20</p>
+        <p><strong>Address:</strong> Sinabaan, Bantay, Ilocos Sur</p>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>Birthday:</strong> December 21, 2004</p>
+      </div>
+      <div id="hobbies-info" style="display:none; margin-top: 20px; font-size: 20px;">
+        <ul style="line-height: 2;">
+          <li>🚴 Cycling</li>
+          <li>🏃 Running</li>
+          <li>🏸 Playing badminton</li>
+          <li>🎮 Sometimes playing online games</li>
+        </ul>
+      </div>
+      <div id="favorites-info" style="display:none; margin-top: 20px; font-size: 20px;">
+        <ul style="line-height: 2;">
+          <li>📺 The Day of the Jackal</li>
+          <li>🎧 Pop and RnB</li>
+          <li>🍕 Pizza</li>
+          <li>🎨 Blue and White</li>
+        </ul>
+      </div>
+      <div id="socials-info" style="display:none; margin-top: 20px; font-size: 20px;">
+        <ul style="line-height: 2;">
+           <li>📘 Facebook: Jasper Peruna Bautista</li>
+          <li>📸 Instagram: wrld.of.jasper</li>
+          <li>📱 Mobile Number: 09xxxxxxxx</li>
+        </ul>
+      </div>
+    </div>
+    <div class="left">
+      <div class="circle-img">
+        <img src="avatar.png" alt="Alex" />
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function showPersonalInfo() {
+      document.getElementById('home-content').style.display = 'none';
+      document.getElementById('personal-info').style.display = 'block';
+      document.getElementById('hobbies-info').style.display = 'none';
+      document.getElementById('favorites-info').style.display = 'none';
+      document.getElementById('socials-info').style.display = 'none';
+    }
+
+    function showHome() {
+      document.getElementById('home-content').style.display = 'block';
+      document.getElementById('personal-info').style.display = 'none';
+      document.getElementById('hobbies-info').style.display = 'none';
+      document.getElementById('favorites-info').style.display = 'none';
+      document.getElementById('socials-info').style.display = 'none';
+    }
+
+    function showHobbies() {
+      document.getElementById('home-content').style.display = 'none';
+      document.getElementById('personal-info').style.display = 'none';
+      document.getElementById('hobbies-info').style.display = 'block';
+      document.getElementById('favorites-info').style.display = 'none';
+      document.getElementById('socials-info').style.display = 'none';
+    }
+
+    function showFavorites() {
+      document.getElementById('home-content').style.display = 'none';
+      document.getElementById('personal-info').style.display = 'none';
+      document.getElementById('hobbies-info').style.display = 'none';
+      document.getElementById('favorites-info').style.display = 'block';
+      document.getElementById('socials-info').style.display = 'none';
+    }
+
+    function showSocials() {
+      document.getElementById('home-content').style.display = 'none';
+      document.getElementById('personal-info').style.display = 'none';
+      document.getElementById('hobbies-info').style.display = 'none';
+      document.getElementById('favorites-info').style.display = 'none';
+      document.getElementById('socials-info').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
